@@ -1,5 +1,5 @@
-# Tubers93 Gui
-# Zythronis Exploits
+# 
+
 Hi i made a tubers script here the script :)
 
 Github Version
